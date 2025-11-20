@@ -1,0 +1,57 @@
+{
+  "WebDriver Init": {
+    "prefix": "init",
+    "body": [
+      "WebDriver driver = new ChromeDriver();",
+      "",
+      "// driver.manage().window().maximize();",
+      "driver.manage().deleteAllCookies();",
+      "driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(30));",
+      "driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));",
+      "",
+      "var url = \"https://${1:Enter URL}\";",
+      "driver.get(url);"
+    ],
+    "description": "simple snippets to initliaze chromedriver"
+  },
+  "public void method": {
+    "prefix": [
+      "pubvoid",
+      "pvm"
+    ],
+    "body": [
+      "public void ${1:methodName}() {",
+      "    $0",
+      "}"
+    ],
+    "description": "Creates a public void method"
+  },
+  "System Out Print": {
+    "prefix": [
+      "print"
+    ],
+    "body": [
+      "System.out.print(${1:msg});"
+    ],
+    "description": "System.out.print()"
+  },
+  "System Out Println": {
+    "prefix": [
+      "println"
+    ],
+    "body": [
+      "System.out.println(${1:msg});"
+    ],
+    "description": "System.out.println()"
+  },
+  "System Out Printf": {
+    "prefix": [
+      "printf"
+    ],
+    "body": [
+      "System.out.printf(${1:\"%s\"}, ${2:value});"
+    ],
+    "description": "System.out.printf()"
+  },
+  "public"
+}

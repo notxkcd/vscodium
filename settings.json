@@ -1,0 +1,86 @@
+{
+  "redhat.telemetry.enabled": false,
+  "amVim.smartRelativeLineNumbers": true,
+  "amVim.useSystemClipboard": true,
+  "editor.fontFamily": "'Inconsolata Nerd Font', 'CaskaydiaMono NF', 'Droid Sans Mono', 'monospace', monospace",
+  "window.zoomLevel": 0.3,
+  "terminal.integrated.fontFamily": "CaskaydiaMono Nerd Font Mono",
+  "workbench.iconTheme": "Monokai Pro (Filter Spectrum) Icons",
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  // "vscode-neovim.neovimExecutablePaths.linux": "/usr/bin/nvim",
+  "vscode-neovim.neovimInitVimPaths.linux": "/home/shahid/.config/nvim/vscode-init.lua",
+  "debug.console.fontFamily": "CaskaydiaMono Nerd Font Mono",
+  "keyboard.dispatch": "keyCode",
+  "multiCommand.commands": [
+    {
+      "command": "multiCommand.focusAndShrinkSidebar",
+      "sequence": [
+        "workbench.action.focusSideBar",
+        "workbench.action.decreaseViewSize"
+      ]
+    },
+    {
+      "command": "multiCommand.focusAndExpandSidebar",
+      "sequence": [
+        "workbench.action.focusSideBar",
+        "workbench.action.increaseViewSize"
+      ]
+    },
+  ],
+  "files.associations": {
+    "compilerlog_right": "log"
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": true,
+  "files.autoSave": "onFocusChange",
+  "debug.console.fontSize": 14,
+  "debug.console.maximumLines": 100000,
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "terminal.external.linuxExec": "kitty",
+  "java.debug.settings.console": "internalConsole",
+  // "editor.tabCompletion": "onlySnippets",
+  // ---------------------- DEBUG CONSOLE CUSTOMIZATION -------------------------------//
+  /* "workbench.colorCustomizations": {
+    "debugConsole.infoForeground": "#2AA198", // Info messages
+    "debugConsole.warningForeground": "#FFA500", // Warning messages
+    "debugConsole.errorForeground": "#FF5555", // Error messages
+    "debugConsole.sourceForeground": "#AAAAAA", // Source code / stack trace lines
+    "debugConsoleInputIcon.foreground": "#FFFFFF" // Input icon color (optional)
+  } */
+  // --------------------------- VIM PIRE --------------------------------
+  "workbench.colorCustomizations": {
+    "debugConsole.foreground": "#5f87ff",
+    "debugConsole.infoForeground": "#5f87ff",
+    "debugConsole.warningForeground": "#ffd700",
+    "debugConsole.errorForeground": "#ff5f5f",
+    "debugConsole.sourceForeground": "#5fd7ff"
+  },
+  "window.titleBarStyle": "native",
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "window.menuBarVisibility": "toggle",
+  "editor.inlayHints.enabled": "off",
+  "terminal.integrated.mouseWheelZoom": true,
+  "[python]": {
+    "diffEditor.ignoreTrimWhitespace": true
+  },
+  "diffEditor.hideUnchangedRegions.enabled": true,
+  "gitlens.defaultDateFormat": null,
+  "gitlens.defaultTimeFormat": null,
+  "terminal.integrated.fontSize": 15
+  // "window.menuBarVisibility": "toggle"
+  // --------------- MONOKAI DARKER -----------------------
+  /* "workbench.colorCustomizations": {
+    "debugConsole.foreground": "#66d9ef", // blue‑cyan
+    "debugConsole.infoForeground": "#66d9ef",
+    "debugConsole.warningForeground": "#fd971f", // orange
+    "debugConsole.errorForeground": "#f92672", // red/pink
+    "debugConsole.sourceForeground": "#ae81ff" // magenta/purple
+  // "window.menuBarVisibility": "toggle"
+  } */
+}
