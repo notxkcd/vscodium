@@ -5,12 +5,12 @@
   "editor.fontFamily": "'Inconsolata Nerd Font', 'CaskaydiaMono NF', 'Droid Sans Mono', 'monospace', monospace",
   "window.zoomLevel": 0.3,
   "terminal.integrated.fontFamily": "CaskaydiaMono Nerd Font Mono",
-  "workbench.iconTheme": "Monokai Pro (Filter Spectrum) Icons",
+  // "workbench.iconTheme": "Monokai Pro (Filter Spectrum) Icons",
   "extensions.experimental.affinity": {
     "asvetliakov.vscode-neovim": 1
   },
   // "vscode-neovim.neovimExecutablePaths.linux": "/usr/bin/nvim",
-  "vscode-neovim.neovimInitVimPaths.linux": "/home/shahid/.config/nvim/vscode-init.lua",
+  "vscode-neovim.neovimInitVimPaths.linux": "/home/shahid/.config/nvim/vscode-nvim/vscode-init.lua",
   "debug.console.fontFamily": "CaskaydiaMono Nerd Font Mono",
   "keyboard.dispatch": "keyCode",
   "multiCommand.commands": [
@@ -32,15 +32,23 @@
   "files.associations": {
     "compilerlog_right": "log"
   },
+  // FIVE SERVER
+  "fiveServer.fullReload": true,
+  "fiveServer.injectBody": true,
+  // LIVE-PREVIEW 
+  "livePreview.fullReload": true,
+  "livePreview.autoRefresh": true,
+  "livePreview.refreshOnFileChange": true,
+  "livePreview.autoRefreshPreview": "On Changes to Saved Files",
+  //-------------------
   "workbench.editor.empty.hint": "hidden",
   "editor.minimap.enabled": false,
-  "editor.formatOnSave": true,
   "files.autoSave": "onFocusChange",
   "debug.console.fontSize": 14,
   "debug.console.maximumLines": 100000,
-  "workbench.colorTheme": "One Dark Pro Darker",
   "terminal.external.linuxExec": "kitty",
   "java.debug.settings.console": "internalConsole",
+  "java.format.settings.google.executable": "/home/shahid/Downloads/google-java-format-1.32.0-all-deps.jar",
   // "editor.tabCompletion": "onlySnippets",
   // ---------------------- DEBUG CONSOLE CUSTOMIZATION -------------------------------//
   /* "workbench.colorCustomizations": {
@@ -56,23 +64,43 @@
     "debugConsole.infoForeground": "#5f87ff",
     "debugConsole.warningForeground": "#ffd700",
     "debugConsole.errorForeground": "#ff5f5f",
-    "debugConsole.sourceForeground": "#5fd7ff"
+    "debugConsole.sourceForeground": "#5fd7ff",
+  // PEEK VIEW 
+    "peekViewEditor.background": "#2D2D2D", // Set the background color
+    "peekViewEditor.border": "#007ACC", // Set the border color
+    "peekViewResult.background": "#1E1E1E", // Set the result background color
+    "peekViewResult.lineForeground": "#D4D4D4", // Set line text color
+    "peekViewResult.selectionBackground": "#444444", // Selection background color
+    "peekViewResult.selectionForeground": "#FFFFFF" // Selection text color
+
   },
   "window.titleBarStyle": "native",
   "editor.multiCursorModifier": "ctrlCmd",
   "editor.codeActionsOnSave": {
     "source.organizeImports": "explicit"
   },
-  "window.menuBarVisibility": "toggle",
   "editor.inlayHints.enabled": "off",
   "terminal.integrated.mouseWheelZoom": true,
   "[python]": {
     "diffEditor.ignoreTrimWhitespace": true
   },
-  "diffEditor.hideUnchangedRegions.enabled": true,
   "gitlens.defaultDateFormat": null,
   "gitlens.defaultTimeFormat": null,
-  "terminal.integrated.fontSize": 15
+  "chat.sendElementsToChat.enabled": false,
+  "update.showReleaseNotes": false,
+  "catppuccin-noctis-icons.hidesExplorerArrows": false,
+  "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+  "editor.codeActions.triggerOnFocusChange": true,
+  "workbench.activityBar.location": "top",
+  "terminal.integrated.fontSize": 15,
+  "testing.resultsView.layout": "treeLeft",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  },
+  // -------------------------
+  // JAVA TEST RUNNER SETTINGS
+  // -------------------------
+  // "livePreview.refreshOnFileChange": true,
   // "window.menuBarVisibility": "toggle"
   // --------------- MONOKAI DARKER -----------------------
   /* "workbench.colorCustomizations": {
@@ -83,4 +111,46 @@
     "debugConsole.sourceForeground": "#ae81ff" // magenta/purple
   // "window.menuBarVisibility": "toggle"
   } */
+
+
+
+"settings.cycle": [
+    {
+        "id": "debugFont",
+        "overrideWorkspaceSettings": false,
+        "values": [
+            { "debug.console.fontSize": 11 },
+            { "debug.console.fontSize": 12 },
+            { "debug.console.fontSize": 13 },
+            { "debug.console.fontSize": 14 },
+            { "debug.console.fontSize": 15 },
+            { "debug.console.fontSize": 16 },
+        ]
+    },
+    {
+        "id": "debugFontReverse",
+        "overrideWorkspaceSettings": false,
+        "values": [
+            { "debug.console.fontSize": 14 },
+            { "debug.console.fontSize": 13 },
+            { "debug.console.fontSize": 12 },
+            { "debug.console.fontSize": 11 },
+        ]
+    }
+],
+"workbench.layoutControl.enabled": false,
+"window.commandCenter": false,
+"workspaceSidebar.rootFolders": [
+  {
+    "path": "/home/shahid/Kode/Java/vscode/workspaces"
+  }
+],
+"hediet.vscode-drawio.resizeImages": null,
+"workbench.colorTheme": "One Dark Pro Darker",
+"diffEditor.hideUnchangedRegions.enabled": true,
+"window.menuBarVisibility": "toggle",
+
+
+
+  
 }

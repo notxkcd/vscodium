@@ -53,5 +53,13 @@
     ],
     "description": "System.out.printf()"
   },
-  "public"
+  "Public Static Void  Method": {
+    "prefix": ["sv","psv"],
+    "body": [
+      "public static void ${1:methodName}() {",
+      "    $0",
+      "}"
+    ],
+    "description": "Creates a public static void method"
+  }
 }
