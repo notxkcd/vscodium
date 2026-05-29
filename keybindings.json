@@ -144,39 +144,6 @@
         "command": "workbench.action.openSettings",
         "args": "java.debug.settings.console"
     },
-
-    {
-        "key": "ctrl+alt+p",
-        "command": "fzf-picker.findFiles"
-    },
-    {
-        "key": "ctrl+alt+shift+p",
-        "command": "fzf-picker.findFilesWithType"
-    },
-    {
-        "key": "ctrl+alt+f",
-        "command": "fzf-picker.findWithinFiles"
-    },
-    {
-        "key": "ctrl+alt+shift+f",
-        "command": "fzf-picker.findWithinFilesWithType"
-    },
-    {
-        "key": "ctrl+alt+r",
-        "command": "fzf-picker.resumeSearch"
-    },
-    {
-        "key": "ctrl+alt+g",
-        "command": "fzf-picker.pickFileFromGitStatus"
-    },
-    {
-        "key": "ctrl+alt+t",
-        "command": "fzf-picker.findTodoFixme"
-    },
-    {
-        "key": "ctrl+alt+k",
-        "command": "fzf-picker.runCustomTask"
-    },
     {
         "key": "ctrl+alt+left",
         "command": "workbench.action.terminal.toggleTerminal",
@@ -227,4 +194,57 @@
         "command": "editor.action.addSelectionToNextFindMatch",
         "when": "editorTextFocus && neovim.mode == 'visual'"
     },
+    {
+        "key": "ctrl+alt+p",
+        "command": "vscode.moveViews",
+        "args": {
+            "viewIds": [
+                "workbench.panel.debug"
+            ],
+            "destination": "panel"
+        }
+    },
+    {
+        "key": "ctrl+alt+s",
+        "command": "vscode.moveViews",
+        "args": {
+            "viewIds": [
+                "workbench.panel.debug"
+            ],
+            "destination": "left" // use "right" if you want the right sidebar
+        }
+    },
+    // Toggle: if debug console is in panel, move to sidebar; if in sidebar, move to panel
+    {
+        "key": "ctrl+alt+d",
+        "command": "vscode.moveViews",
+        "args": {
+            "viewIds": [
+                "workbench.panel.debug"
+            ],
+            "destination": "left"
+        },
+        "when": "viewContainerLocation == 'panel'"
+    },
+    {
+        "key": "ctrl+alt+d",
+        "command": "vscode.moveViews",
+        "args": {
+            "viewIds": [
+                "workbench.panel.debug"
+            ],
+            "destination": "panel"
+        },
+        "when": "viewContainerLocation == 'sideBar'"
+    },
+    // {
+    //     "key": "ctrl+m",
+    //     "command": "notebook.cell.changeToMarkdown",
+    //     "when": "notebookEditorFocused && !inputFocus"
+    // },
+    {
+        "key": "ctrl+y",
+        "command": "notebook.cell.changeToCode",
+        "when": "notebookEditorFocused && !inputFocus"
+    }
 ]

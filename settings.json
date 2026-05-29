@@ -44,7 +44,7 @@
   "workbench.editor.empty.hint": "hidden",
   "editor.minimap.enabled": false,
   "files.autoSave": "onFocusChange",
-  "debug.console.fontSize": 14,
+  "debug.console.fontSize": 16,
   "debug.console.maximumLines": 100000,
   "terminal.external.linuxExec": "kitty",
   "java.debug.settings.console": "internalConsole",
@@ -65,19 +65,19 @@
     "debugConsole.warningForeground": "#ffd700",
     "debugConsole.errorForeground": "#ff5f5f",
     "debugConsole.sourceForeground": "#5fd7ff",
-  // PEEK VIEW 
+    // PEEK VIEW 
     "peekViewEditor.background": "#2D2D2D", // Set the background color
     "peekViewEditor.border": "#007ACC", // Set the border color
     "peekViewResult.background": "#1E1E1E", // Set the result background color
     "peekViewResult.lineForeground": "#D4D4D4", // Set line text color
     "peekViewResult.selectionBackground": "#444444", // Selection background color
     "peekViewResult.selectionForeground": "#FFFFFF" // Selection text color
-
   },
   "window.titleBarStyle": "native",
   "editor.multiCursorModifier": "ctrlCmd",
   "editor.codeActionsOnSave": {
-    "source.organizeImports": "explicit"
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
   },
   "editor.inlayHints.enabled": "off",
   "terminal.integrated.mouseWheelZoom": true,
@@ -91,7 +91,7 @@
   "catppuccin-noctis-icons.hidesExplorerArrows": false,
   "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
   "editor.codeActions.triggerOnFocusChange": true,
-  "workbench.activityBar.location": "top",
+  "workbench.activityBar.location": "hidden",
   "terminal.integrated.fontSize": 15,
   "testing.resultsView.layout": "treeLeft",
   "[java]": {
@@ -111,46 +111,67 @@
     "debugConsole.sourceForeground": "#ae81ff" // magenta/purple
   // "window.menuBarVisibility": "toggle"
   } */
-
-
-
-"settings.cycle": [
+  "settings.cycle": [
     {
-        "id": "debugFont",
-        "overrideWorkspaceSettings": false,
-        "values": [
-            { "debug.console.fontSize": 11 },
-            { "debug.console.fontSize": 12 },
-            { "debug.console.fontSize": 13 },
-            { "debug.console.fontSize": 14 },
-            { "debug.console.fontSize": 15 },
-            { "debug.console.fontSize": 16 },
-        ]
+      "id": "debugFont",
+      "overrideWorkspaceSettings": false,
+      "values": [
+        {
+          "debug.console.fontSize": 11
+        },
+        {
+          "debug.console.fontSize": 12
+        },
+        {
+          "debug.console.fontSize": 13
+        },
+        {
+          "debug.console.fontSize": 14
+        },
+        {
+          "debug.console.fontSize": 15
+        },
+        {
+          "debug.console.fontSize": 16
+        },
+      ]
     },
     {
-        "id": "debugFontReverse",
-        "overrideWorkspaceSettings": false,
-        "values": [
-            { "debug.console.fontSize": 14 },
-            { "debug.console.fontSize": 13 },
-            { "debug.console.fontSize": 12 },
-            { "debug.console.fontSize": 11 },
-        ]
+      "id": "debugFontReverse",
+      "overrideWorkspaceSettings": false,
+      "values": [
+        {
+          "debug.console.fontSize": 14
+        },
+        {
+          "debug.console.fontSize": 13
+        },
+        {
+          "debug.console.fontSize": 12
+        },
+        {
+          "debug.console.fontSize": 11
+        },
+      ]
     }
-],
-"workbench.layoutControl.enabled": false,
-"window.commandCenter": false,
-"workspaceSidebar.rootFolders": [
-  {
-    "path": "/home/shahid/Kode/Java/vscode/workspaces"
-  }
-],
-"hediet.vscode-drawio.resizeImages": null,
-"workbench.colorTheme": "One Dark Pro Darker",
-"diffEditor.hideUnchangedRegions.enabled": true,
-"window.menuBarVisibility": "toggle",
-
-
-
-  
+  ],
+  "workbench.layoutControl.enabled": false,
+  "window.commandCenter": false,
+  "workspaceSidebar.rootFolders": [
+    {
+      "path": "/home/shahid/Kode/Java/vscode/workspaces"
+    }
+  ],
+  "hediet.vscode-drawio.resizeImages": null,
+  "diffEditor.hideUnchangedRegions.enabled": true,
+  "java.test.config": {},
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": true,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "playwright.reuseBrowser": true,
+  "editor.formatOnSave": true,
+  "notebook.output.fontSize": 18,
+  "window.menuBarVisibility": "toggle",
+  "breadcrumbs.enabled": false,
+  "workbench.colorTheme": "IntelliJ IDEA New UI Dark",
 }
